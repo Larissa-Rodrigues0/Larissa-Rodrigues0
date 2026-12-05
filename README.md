@@ -2,7 +2,7 @@
 
 **`Desenvolvedora FullStack`**
 
-Me chamo Larissa Rodrigues, tenho 19 anos e sou natural de Araraquara-SP. Concluí o ensino médio na ETEC, com o curso técnico em Desenvolcimento de Software. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na FATEC.
+Me chamo Larissa Rodrigues, tenho 19 anos e sou natural de Araraquara-SP. Concluí o ensino médio na ETEC, com o curso técnico em Desenvolvimento de Software. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na FATEC e conclui agora em novembro/2026 no Senac de Araraquara o curso Técnico de Tecnologia da Informação.
 
 ### 🤖 Linguagens e Tecnologias
 
