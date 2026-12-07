@@ -2,11 +2,10 @@
 
 # 👩🏻‍💻 Olá, eu sou a Larissa Rodrigues!
 
-**Desenvolvedora FullStack em formação | Análise e Desenvolvimento de Sistemas**
+**Desenvolvedora Backend em formação | Análise e Desenvolvimento de Sistemas**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
-[![Portfólio](https://img.shields.io/badge/Portfólio-255E63?style=for-the-badge&logo=About.me&logoColor=white)](https://SEU-PORTFOLIO.com)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU-EMAIL@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/SEU-USUARIO](https://www.linkedin.com/in/larissa-rodrigues1601/))
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:larissarodrigues160107@gmail.com)
 
 </div>
 
