@@ -15,12 +15,7 @@ Atualmente, estou aprofundando meus conhecimentos em desenvolvimento de aplicaç
   <span>Ferramentas e tecnologias</span>
 </h2>
 
-| **Linguagens** | JavaScript / Python / C# / SQL |
-| **Back-End** | Python / C# / APIs REST |
-| **Front-End** | HTML5 / CSS3 |
-| **Banco de Dados** | MySQL |
-| **Ferramentas** | Visual Studio Code |
-| **Controle de versão** | Git / GitHub |
+<table>   <tr>     <th>Categoria</th>     <th>Tecnologias</th>   </tr>   <tr>     <td><strong>Linguagens</strong></td>     <td>JavaScript / Python / C# / SQL</td>   </tr>   <tr>     <td><strong>Back-End</strong></td>     <td>Node.js / APIs REST</td>   </tr>   <tr>     <td><strong>Front-End</strong></td>     <td>HTML5 / CSS3</td>   </tr>   <tr>     <td><strong>Banco de Dados</strong></td>     <td>MySQL</td>   </tr>   <tr>     <td><strong>Ferramentas</strong></td>     <td>Visual Studio Code</td>   </tr>   <tr>     <td><strong>Controle de versão</strong></td>     <td>Git / GitHub</td>   </tr> </table>
 
 ---
 
