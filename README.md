@@ -14,6 +14,7 @@ Atualmente, estou aprofundando meus conhecimentos em desenvolvimento de aplicaç
   <img src="https://placehold.co/15x15/A970FF/A970FF.png" width="15" height="15" />
   <span>Ferramentas e tecnologias</span>
 </h2>
+
 | **Linguagens** | JavaScript / Python / C# / SQL |
 | **Back-End** | Python / C# / APIs REST |
 | **Front-End** | HTML5 / CSS3 |
