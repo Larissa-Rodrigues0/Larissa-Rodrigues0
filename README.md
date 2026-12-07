@@ -2,7 +2,7 @@
   <img src="./banner.png" width="100%" alt="Larissa Rodrigues"/>
  </div>
  
-- ![#A970FF](https://placehold.co/15x15/f03c15/f03c15.png) `#A970FF`<h2>Sobre mim</h2>
+- ![#A970FF](https://placehold.co/15x15/A970FF/A970FF.png)<h2>Sobre mim</h2>
 
 Estudante de Análise e Desenvolvimento de Sistemas na FATEC, com formação técnica em Tecnologia da Informação e Desenvolvimento de Software.
 
@@ -10,7 +10,7 @@ Tenho interesse em desenvolvimento de software, especialmente na área de Back-E
 
 Atualmente, estou aprofundando meus conhecimentos em desenvolvimento de aplicações, integração de APIs, SQL e arquitetura de software.
 
-- ![#A970FF](https://placehold.co/15x15/f03c15/f03c15.png) `#A970FF`<h2>Ferramentas e tecnologias</h2>
+- ![#A970FF](https://placehold.co/15x15/A970FF/A970FF.png)<h2>Ferramentas e tecnologias</h2>
 
 | **Linguagens** | JavaScript / Python / C# / SQL |
 | **Back-End** | Python / C# / APIs REST |
