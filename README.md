@@ -1,10 +1,6 @@
  <div align="center">
   <img src="./banner.png" width="100%" alt="Larissa Rodrigues"/>
-</div>
-
-<div align="right">
-  <a href="#sobre-mim">Português</a>
-</div>
+ </div>
 
 ## Sobre mim
 
@@ -28,5 +24,5 @@ Atualmente, estou aprofundando meus conhecimentos em desenvolvimento de aplicaç
 ---
 
 <div align="center">
-  <sub>Em constante aprendizado e desenvolvimento.</sub>
+  <sub color="purple">Em constante aprendizado e desenvolvimento.</sub>
 </div>
