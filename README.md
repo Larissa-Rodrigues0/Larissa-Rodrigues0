@@ -12,12 +12,10 @@ Atualmente, estou aprofundando meus conhecimentos em desenvolvimento de aplicaç
 
 <h2 style="color: #A970FF;">Ferramentas e tecnologias</h2>
 
-| Categoria | Tecnologias |
-|:---|:---|
-| **Linguagens** | JavaScript / Python / C# |
-| **Back-End** | Node.js / APIs REST |
+| **Linguagens** | JavaScript / Python / C# / SQL |
+| **Back-End** | Python / C# / APIs REST |
 | **Front-End** | HTML5 / CSS3 |
-| **Banco de Dados** | MySQL / SQL |
+| **Banco de Dados** | MySQL |
 | **Ferramentas** | Visual Studio Code |
 | **Controle de versão** | Git / GitHub |
 
