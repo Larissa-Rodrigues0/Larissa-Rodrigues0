@@ -1,8 +1,8 @@
  <div align="center">
   <img src="./banner.png" width="100%" alt="Larissa Rodrigues"/>
  </div>
-
-## Sobre mim
+ 
+<h2 style="color: #A970FF;">Sobre mim</h2>
 
 Estudante de Análise e Desenvolvimento de Sistemas na FATEC, com formação técnica em Tecnologia da Informação e Desenvolvimento de Software.
 
@@ -10,7 +10,7 @@ Tenho interesse em desenvolvimento de software, especialmente na área de Back-E
 
 Atualmente, estou aprofundando meus conhecimentos em desenvolvimento de aplicações, integração de APIs, SQL e arquitetura de software.
 
-## Ferramentas e tecnologias
+<h2 style="color: #A970FF;">Ferramentas e tecnologias</h2>
 
 | Categoria | Tecnologias |
 |:---|:---|
@@ -24,5 +24,9 @@ Atualmente, estou aprofundando meus conhecimentos em desenvolvimento de aplicaç
 ---
 
 <div align="center">
-  <sub color="purple">Em constante aprendizado e desenvolvimento.</sub>
+  <sub>
+    <span style="color: #A970FF;">
+      Em constante aprendizado e desenvolvimento.
+    </span>
+  </sub>
 </div>
